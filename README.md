@@ -1,6 +1,6 @@
 # Pukar Ojha 👋
 
-I build systems that handle **real-time data, scale under pressure, and actually get used**.
+I build systems that handle **real-time data, scale under pressure, and solve real-world problems**.
 
 ---
 
@@ -8,35 +8,37 @@ I build systems that handle **real-time data, scale under pressure, and actually
 
 * Real-time data systems (geospatial, event-driven)
 * Scalable backend architectures
-* Full-stack applications with production constraints
+* Full-stack platforms with real users and workflows
 
 ---
 
 ## 🧠 Selected Work
 
+### 💼 Wager — Freelance & Job Marketplace
+
+A platform connecting **job seekers, employers, and freelancers in one system**
+→ Inspired by platforms like LinkedIn + Upwork
+→ Built with MERN stack (MongoDB, Express, React, Node.js)
+→ Designed for **multi-user interactions and real-time bidding workflows**
+→ JWT-based authentication and scalable NoSQL schema
+
+---
+
 ### 🌦 WeatherDriver
 
-Real-time navigation system that combines **live weather + geospatial data**
+Real-time navigation system combining **live weather + geospatial data**
 → Sub-300ms response times
-→ Asynchronous data pipelines (Google Maps + NOAA)
+→ Asynchronous pipelines (Google Maps + NOAA APIs)
 → Built with React Native, Node.js, AWS
 
 ---
 
 ### ⚙️ Automation Systems
 
-Internal tools for billing, scheduling, and inventory
+Internal business tools (billing, scheduling, inventory)
 → Reduced manual work by 40%
 → Saved 20+ hours/week
-→ Built with C# and OOP design principles
-
----
-
-### 🏥 Doctor Appointment System
-
-Full-stack scheduling platform with structured backend architecture
-→ React + Node.js + PostgreSQL
-→ Designed for real-world workflows and data consistency
+→ Built with C# and scalable OOP design
 
 ---
 
@@ -55,7 +57,7 @@ React • React Native • Node.js • .NET • AWS • Azure • PostgreSQL •
 ## 📍 Current Direction
 
 * Exploring distributed systems & system design
-* Working with real-time and data-heavy applications
+* Building real-time and data-intensive applications
 * Learning computer vision + ML pipelines
 
 ---
